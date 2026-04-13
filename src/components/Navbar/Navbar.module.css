@@ -1,0 +1,132 @@
+nav {
+  padding: 0 30px;
+}
+
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  border: 2px solid #262626;
+  border-left: none;
+  border-right: none;
+  border-radius: 12px;
+}
+
+.logo {
+  background-color: #ff8d4d;
+  display: flex;
+  align-items: center;
+  padding: 20px 24px;
+  border: 2px solid #262626;
+  border-top: none;
+  border-bottom: none;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.logoImg {
+  height: clamp(30px, 4vw, 34px);
+  width: auto;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+}
+
+.ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  height: 100%;
+}
+
+.ul li {
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  border-left: 2px solid #262626;
+  height: 100%;
+  cursor: pointer;
+}
+
+.btn {
+  height: 100%;
+  padding: 0 20px;
+  background-color: #ffae80;
+  border: 2px solid #262626;
+  border-top: none;
+  border-bottom: none;
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.bars {
+  display: none;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .links {
+    position: relative;
+    border-right: 2px solid #262626;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+  }
+  .ul {
+    display: none;
+    position: absolute;
+    flex-direction: column;
+    right: 0;
+    top: 100%;
+    width: 250px;
+    background-color: #fff;
+    height: 220px;
+    z-index: 100;
+    border: 2px solid #262626;
+  }
+
+  .ulOpen {
+    display: flex;
+  }
+
+  .ul li {
+    padding: 12px 16px;
+    border-left: none;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+    cursor: pointer;
+  }
+
+  .ul li:last-child {
+    border-bottom: none;
+  }
+
+  .ul li:hover {
+    background: #f5f5f5;
+  }
+
+  .btn {
+    display: none;
+    cursor: pointer;
+  }
+
+  .bars {
+    display: block;
+  }
+}
+
+@media (max-width: 900px) {
+  .ul li {
+    padding: 0 6px;
+    font-size: 13px;
+  }
+
+  .btn {
+    padding: 0 14px;
+    display: block;
+  }
+}
