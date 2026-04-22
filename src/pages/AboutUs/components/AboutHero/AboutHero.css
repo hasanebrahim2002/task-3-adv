@@ -1,0 +1,61 @@
+.aboutSection {
+  background-color: #ffffff;
+  position: relative;
+  margin: 40px 50px 0 50px;
+  border: 2px solid #262626;
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 #222;
+  .heroImg {
+    position: absolute;
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+  .container {
+    padding: 100px 80px 100px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    .left {
+      h2 {
+        font-family: "Raleway", sans-serif !important;
+        font-weight: 700;
+        font-size: 38px;
+        margin: 10px 0;
+      }
+      .AboutBtn {
+        padding: 8px 16px;
+        border: 2px solid #262626;
+        background-color: #ffffff;
+        border-radius: 6px;
+      }
+    }
+    .right {
+      p {
+        font-weight: 500;
+        line-height: 150%;
+      }
+    }
+  }
+}
+
+@media (max-width: 982px) {
+  .aboutSection {
+    margin: 40px 16px;
+    .heroImg {
+      width: 100px;
+      height: 100px;
+    }
+    .container {
+      text-align: center;
+      padding: 100px 30px;
+      grid-template-columns: 1fr;
+      .left {
+        h2 {
+          font-size: 28px;
+        }
+      }
+    }
+  }
+}

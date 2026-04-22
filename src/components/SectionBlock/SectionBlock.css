@@ -1,0 +1,30 @@
+.headerSection {
+  text-align: center;
+  margin: 150px 0 70px 0;
+}
+
+.badge {
+  display: inline-block;
+  border: 2px solid #222;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.headerSection h2 {
+  font-size: 44px;
+  margin: 15px 0;
+}
+
+.headerSection p {
+  color: #333333;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .headerSection h2 {
+    font-size: 32px;
+  }
+}

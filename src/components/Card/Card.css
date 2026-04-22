@@ -1,0 +1,66 @@
+.benefits {
+  padding: 0 75px;
+}
+
+.cardsSection {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  position: relative;
+  background: #fff;
+  border: 2px solid #222;
+  border-radius: 14px;
+  padding: 50px 20px 25px;
+  box-shadow: 6px 6px 0 #222;
+}
+
+.icon {
+  position: absolute;
+  top: -22px;
+  left: 20px;
+  width: 48px;
+  height: 48px;
+  background: #f7d8c4;
+  border: 2px solid #222;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+}
+
+.card p {
+  font-size: 14px;
+  color: #4c4c4d;
+  line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+  .cardsSection {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .cardsSection {
+    grid-template-columns: 1fr;
+  }
+  .benefits {
+    padding: 10px;
+  }
+}

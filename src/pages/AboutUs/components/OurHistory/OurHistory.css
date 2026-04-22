@@ -1,0 +1,169 @@
+/* .historySection {
+  padding: 0 80px;
+  .containerHistory {
+    background-color: #ffffff;
+    box-shadow: 6px 6px 0 #222;
+    border: 2px solid #262626;
+    border-radius: 12px;
+    padding: 100px 100px 100px 173px;
+    .cardHistory {
+      display: flex;
+      justify-content: center;
+      .leftHistory {
+        display: flex;
+        align-items: center;
+        box-shadow: 6px 6px 0 #222;
+        border: 2px solid #262626;
+        .historyImg {
+          width: 70px;
+          height: 70px;
+          img {
+            width: 100%;
+            height: 100%;
+          }
+        }
+        h2 {
+          margin: 0 0 0 20px;
+          font-size: 48px;
+          font-family: Raleway;
+        }
+      }
+    }
+  }
+} */
+
+.historySection {
+  padding: 0 80px;
+}
+
+.containerHistory {
+  position: relative;
+  background-color: #ffffff;
+  box-shadow: 6px 6px 0 #222;
+  border: 2px solid #262626;
+  border-radius: 12px;
+  padding: 100px 100px 100px 173px;
+}
+
+/* الخط العمودي */
+.containerHistory::before {
+  content: "";
+  position: absolute;
+  left: 80px;
+  top: 21%;
+  width: 2px;
+  height: 58%;
+  background: #262626;
+}
+
+.cardHistory {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.cardHistory::before {
+  border: 2px solid #262626;
+  content: "";
+  position: absolute;
+  left: -1%;
+  top: 45%;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+}
+.cardHistory::after {
+  content: "";
+  position: absolute;
+  left: -82px;
+  top: 78px;
+  width: 72px;
+  height: 2px;
+  background: #262626;
+  box-shadow:
+    rgba(227, 160, 122, 0.25) 0px 4px 10px,
+    #ffbe99 0px 0px 0px 2px;
+}
+
+.leftHistory,
+.rightHistory {
+  padding: 20px;
+}
+
+.leftHistory {
+  display: flex;
+  border: 2px solid #262626;
+  border-radius: 10px;
+  align-items: center;
+  box-shadow: 6px 6px 0 #222;
+  gap: 20px;
+}
+
+.historyImg {
+  width: 70px;
+  height: 70px;
+}
+
+.historyImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.year {
+  font-size: 48px;
+  margin: 0;
+  font-family: "Raleway", sans-serif;
+}
+
+.rightHistory {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rightHistory h3 {
+  margin: 0 0 10px;
+}
+
+.rightHistory p {
+  margin: 0;
+  word-break: break-word;
+}
+.connector {
+  position: absolute;
+  left: -10%;
+  top: 47%;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  border: 2px solid #262626;
+}
+
+@media (max-width: 982px) {
+  .cardHistory {
+    display: flex;
+    flex-direction: column;
+  }
+  .containerHistory {
+    padding: 60px 7px 100px 0px;
+  }
+  .cardHistory::before {
+    left: -2%;
+    top: 15%;
+  }
+  .containerHistory::before {
+    left: 80px;
+    top: 13%;
+    height: 64%;
+  }
+  .connector {
+    left: -20%;
+    top: 23%;
+  }
+}

@@ -118,7 +118,15 @@ nav {
     display: block;
   }
 }
-
+.active {
+  background-color: #ffefe5;
+}
+.linkAncor {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 20px;
+  all: unset;
+}
 @media (max-width: 900px) {
   .ul li {
     padding: 0 6px;
